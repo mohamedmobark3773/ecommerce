@@ -36,7 +36,7 @@ export function HomePage() {
   };
 
   const slides = [
-    { bg: "from-[#0f172a] to-[#1e3a8a]", tag: t(lang, "عرض حصري", "Exclusive Deal"), title: t(lang, "آيفون 15 برو ماكس", "iPhone 15 Pro Max"), sub: t(lang, "خصم يصل إلى 15% على أحدث إصدار", "Up to 15% off the latest release"), cta: t(lang, "تسوق الآن", "Shop Now"), img: "https://images.unsplash.com/photo-1696446702183-cbd60c3b01f5?w=600&h=400&fit=crop&auto=format" },
+    { bg: "from-[#0f172a] to-[#1e3a8a]", tag: t(lang, "عرض حصري", "Exclusive Deal"), title: t(lang, "آيفون 15 برو ماكس", "iPhone 15 Pro Max"), sub: t(lang, "خصم يصل إلى 15% على أحدث إصدار", "Up to 15% off the latest release"), cta: t(lang, "تسوق الآن", "Shop Now"), img: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&h=400&fit=crop&auto=format" },
     { bg: "from-[#134e4a] to-[#0f172a]", tag: t(lang, "جديد", "New Arrival"), title: t(lang, "ماك بوك برو 14", "MacBook Pro 14"), sub: t(lang, "أداء استثنائي بشريحة M3 Pro", "Exceptional performance with M3 Pro"), cta: t(lang, "اكتشف المزيد", "Discover More"), img: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&h=400&fit=crop&auto=format" },
     { bg: "from-[#312e81] to-[#0f172a]", tag: t(lang, "الأكثر مبيعاً", "Best Seller"), title: t(lang, "سوني WH-1000XM5", "Sony WH-1000XM5"), sub: t(lang, "أفضل سماعات عزل ضوضاء في العالم", "World's best noise-canceling headphones"), cta: t(lang, "تسوق الآن", "Shop Now"), img: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop&auto=format" },
   ];
