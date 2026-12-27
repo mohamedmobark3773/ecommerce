@@ -123,7 +123,7 @@ export function AuthPage({ type }: { type: "login" | "register" | "forgot" }) {
   return (
     <div className="min-h-screen flex items-center justify-center px-4 py-12 bg-background">
       {/* Top bar */}
-      <div className="fixed top-4 start-4 z-50 flex items-center gap-3">
+      <div className="hidden">
         <Link href="/" className="flex items-center gap-2 bg-card border border-border px-4 py-2 rounded-xl text-sm font-semibold hover:bg-muted shadow-sm transition-colors">
           <Zap className="w-4 h-4 text-primary" />
           <span className="font-black"><span className="text-primary">سوق</span>X</span>
