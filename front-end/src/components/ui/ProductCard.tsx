@@ -80,7 +80,7 @@ export function ProductCard({ product }: { product: ProductCardData }) {
     >
       <div className="relative overflow-hidden bg-muted aspect-square">
         <img
-          src={image}
+          src={image} onError={(e) => { e.currentTarget.src = "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&h=600&fit=crop&auto=format"; }}
           alt={title}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
